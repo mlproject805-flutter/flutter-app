@@ -1,0 +1,63 @@
+[
+  {
+    "senderName": "John Smith",
+    "messagePreview": "Hey, are we still meeting tomorrow for the project discussion?",
+    "timestamp": "10:30 AM"
+  },
+  {
+    "senderName": "Sarah Johnson",
+    "messagePreview": "Thanks for your help with the presentation. It went great!",
+    "timestamp": "9:15 AM"
+  },
+  {
+    "senderName": "Mike Davis",
+    "messagePreview": "Can you send me the latest version of the document?",
+    "timestamp": "Yesterday"
+  },
+  {
+    "senderName": "Emily Brown",
+    "messagePreview": "The meeting has been rescheduled to next week.",
+    "timestamp": "Yesterday"
+  },
+  {
+    "senderName": "David Wilson",
+    "messagePreview": "Great work on the new feature! The team loves it.",
+    "timestamp": "2 days ago"
+  },
+  {
+    "senderName": "Lisa Anderson",
+    "messagePreview": "I have a question about the budget proposal. Can we discuss?",
+    "timestamp": "2 days ago"
+  },
+  {
+    "senderName": "Robert Taylor",
+    "messagePreview": "The client approved the design. We can proceed!",
+    "timestamp": "3 days ago"
+  },
+  {
+    "senderName": "Jennifer Martinez",
+    "messagePreview": "Happy birthday! Hope you have a wonderful day!",
+    "timestamp": "3 days ago"
+  },
+  {
+    "senderName": "Chris Lee",
+    "messagePreview": "The code review is complete. All looks good!",
+    "timestamp": "4 days ago"
+  },
+  {
+    "senderName": "Amanda White",
+    "messagePreview": "Don't forget about the team lunch this Friday.",
+    "timestamp": "4 days ago"
+  },
+  {
+    "senderName": "James Garcia",
+    "messagePreview": "I need your feedback on the new marketing strategy.",
+    "timestamp": "5 days ago"
+  },
+  {
+    "senderName": "Maria Rodriguez",
+    "messagePreview": "The quarterly report is ready for review.",
+    "timestamp": "1 week ago"
+  }
+]
+
