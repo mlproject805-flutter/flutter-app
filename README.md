@@ -2,7 +2,7 @@
 
 A Flutter application that displays a dynamic list of messages loaded from a JSON file. The app features a modern Material Design 3 interface with interactive message cards.
 
-## 📱 Features
+##  Features
 
 - **Dynamic Message List**: Loads messages from JSON file (`assets/messages.json`)
 - **Interactive UI**: Tap any message to see a SnackBar notification
@@ -10,7 +10,7 @@ A Flutter application that displays a dynamic list of messages loaded from a JSO
 - **Error Handling**: Graceful handling of loading states and errors
 - **Responsive Layout**: Beautiful list view with avatars, timestamps, and message previews
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -23,8 +23,8 @@ A Flutter application that displays a dynamic list of messages loaded from a JSO
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/supplementary-task-flutter-app.git
-cd supplementary-task-flutter-app
+git clone https://github.com/mlproject805-flutter/flutter-app.git
+cd flutter-app
 ```
 
 2. Install dependencies:
@@ -82,7 +82,7 @@ Messages are stored in `assets/messages.json` with the following structure:
 - [Dart Language Tour](https://dart.dev/guides/language/language-tour)
 - [Material Design 3](https://m3.material.io/)
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
@@ -90,11 +90,11 @@ Messages are stored in `assets/messages.json` with the following structure:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+##  License
 
 This project is open source and available for educational purposes.
 
-## 👨‍💻 Author
+##  Author
 
 ICT 107 Workshop 7 - Supplementary Task
 
